@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#fbf5e9" />
+    <meta
+      name="description"
+      content="A private word game for 3–20 friends. Pick a category, flip your card and blend in."
+    />
+    <title>Chameleon</title>
+    <link rel="icon" href="assets/chameleon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="assets/supabase.js"></script>
+    <script defer src="config.js"></script>
+    <script defer src="samples.js"></script>
+    <script defer src="preview.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <div class="hills" aria-hidden="true">
+      <svg viewBox="0 0 430 94" preserveAspectRatio="none">
+        <path fill="#c6d6ab" d="M0 0 C90 0 170 76 430 96 H0Z" />
+        <path fill="#dbe6c2" d="M0 94 C205 94 316 34 430 9 V94Z" />
+        <path fill="#b3ca92" d="M0 75 Q116 31 391 95 H0Z" />
+        <path fill="#9fb97c" d="M0 55 C77 40 138 59 249 94 H0Z" />
+      </svg>
+    </div>
+    <main id="app"><noscript>Enable JavaScript to play Chameleon.</noscript></main>
+    <dialog id="modal" aria-labelledby="modal-title"></dialog>
+    <div id="message" role="status" hidden></div>
+  </body>
+</html>
